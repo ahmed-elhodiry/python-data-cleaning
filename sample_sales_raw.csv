@@ -1,0 +1,172 @@
+order_id,order_date,customer_name,city,product,quantity,unit_price
+SO-1136,"Jun 1, 2026",Mahmoud Ezzat,Giza,Wireless Mouse,1200,106.77
+SO-1085,2026-04-16,  Omar Sherif,Giza,Wireless Mouse,1200,1085.57
+SO-1045,2026-06-30,Omar Sherif,Alexandria,Wireless Mouse,9,1755.35
+SO-1063,2026-01-05,Omar Sherif,Aswan,Monitor 24,0,2194.40
+SO-1079,2026-06-06,Nada Farouk   ,Cairo,Wireless Mouse,58,1647.95
+SO-1038,2026-06-04,Bassel Hany,MANSOURA,Mechanical Keyboard,7,1253.31
+SO-1044,2026-03-15,Sherif Amin,Cairo,Headset, 6 ,1858.65
+SO-1086,2026-03-19,  Aya Mahmoud,Aswan   ,USB-C Hub,1200,1862.32
+SO-1104,2026-01-15,  Sara Adel,  Tanta,Wireless Mouse,51,1173.36
+SO-1039,2026-02-18,Tarek Fouad,Alexandria,Mechanical Keyboard,39,2084.76
+SO-1090,2026-03-06,Sara Adel,Alexandria,Laptop Sleeve,1,1956.03
+SO-1115,2026-06-11,Youssef Kamal,Aswan,Mechanical Keyboard,41,557.78
+SO-1018,25/05/2026,Youssef Kamal,Giza,Cable Organizer,6,2073.14
+SO-1088,2026-04-27,Sara Adel   ,Alexandria,Mechanical Keyboard,1200,2205.85
+SO-1039,2026-02-18,Tarek Fouad,Alexandria,Mechanical Keyboard,39,2084.76
+SO-1025,2026-04-04,Bassel Hany,Giza,Webcam 1080p,-1200,2172.23
+SO-1027,2026-04-29,Aya Mahmoud   ,Tanta,Webcam 1080p,1200,2263.43
+SO-1140,08/04/2026,Omar Sherif,Giza,Monitor 24,3,654.52
+SO-1116,2026-04-05,Omar Sherif,Mansoura,Webcam 1080p,0,1518.50
+SO-1110,08-06-2026,Rana Ibrahim,Tanta,USB-C Hub,56,2156.57
+SO-1031,09/05/2026,Bassel Hany,Cairo,Cable Organizer,1200,2072.29
+SO-1112,2026-04-04,Karim Nabil,Tanta,Laptop Stand,12,1491.49
+SO-1126,13-03-2026,Omar Sherif,Aswan,Cable Organizer,2,427.54
+
+SO-1036,2026-06-24,  Hala Mostafa,Tanta,Monitor 24,38,1565.00
+SO-1142,2026-01-24,Youssef Kamal,Tanta,Wireless Mouse,6,885.31
+SO-1067,2026-03-18,Mona Fathy,Alexandria,Laptop Sleeve,67,321.89
+SO-1046,2026-04-13,Mona Fathy,Giza,Headset,10,313.08
+SO-1051,2026-02-12,Aya Mahmoud,Alexandria ,Laptop Stand,84,156.46
+SO-1105,2026-04-11,Sara Adel   ,Cairo,Mechanical Keyboard,84,201.03
+SO-1003,2026-02-08,Hala Mostafa,Mansoura,Laptop Sleeve,11,1290.50
+,,,,,,
+SO-1120,"May 27, 2026",Mona Fathy,Tanta,Laptop Stand,6,1858.11
+SO-1001,2026-03-07,Dina Samir,Alexandria ,Wireless Mouse,1200,2318.82
+SO-1109,2026-05-21,Omar Sherif,Giza,Mechanical Keyboard,81,2080.70
+SO-1010,12 February 2026,Mona Fathy,Cairo,Webcam 1080p,1200,253.47
+SO-1113,2026-01-31,Rana Ibrahim,Tanta,Monitor 24,73,$951.07
+SO-1034,28 March 2026,Youssef Kamal,Tanta,Mechanical Keyboard,62,370.30
+SO-1009,2026-02-25,Sara Adel,Tanta,Headset,12,894.51
+,,,,,,
+SO-1029,2026-06-19,Youssef Kamal, Cairo ,Cable Organizer,34,753.20
+SO-1064,2026-05-02,Sara Adel,ASWAN,Docking Station,3,875.01
+SO-1059,2026-06-06,Hala Mostafa,Aswan,USB-C Hub,0,2099.42
+SO-1083,2026-03-26,Mahmoud Ezzat,Alexandria,Monitor 24,12,520.37
+SO-1050,2026-06-16,Sara  Adel,  Mansoura,Laptop Stand,6,1345.35
+SO-1070,2026-01-31,  Bassel Hany,Giza,Webcam 1080p,3,1747.34
+SO-1131,2026-03-05,Rana Ibrahim   ,Giza   ,Laptop Stand,72,841.50
+SO-1122,2026-06-29,Sara Adel,MANSOURA,Cable Organizer,1200,1114.27
+
+SO-1047,2026-02-09,Tarek Fouad,Alexandria,Headset, 5 ,"$2,119.68"
+
+SO-1106,09-06-2026,Nour Hassan,Cairo,Headset,1200,1494.90
+SO-1032,2026-03-06,Omar Sherif,Giza,Cable Organizer,1200,2211.57
+SO-1094,2026-01-21,Omar Sherif,GIZA,Laptop Sleeve,32,1132.80
+SO-1109,2026-05-21,Omar Sherif,Giza,Mechanical Keyboard,81,2080.70
+SO-1004,2026-01-22,  Omar Sherif,Giza,Laptop Sleeve,7,212.02
+SO-1125,2026-05-04,Hala Mostafa   ,  Cairo,Docking Station,9,154.96
+SO-1041,2026-01-09,Hala Mostafa,ASWAN,USB-C Hub,11,503.34
+SO-1008,2026-01-13,Mahmoud Ezzat,الاسكندرية,Wireless Mouse,4,138.83
+SO-1006,2026-05-11,Youssef Kamal,MANSOURA,USB-C Hub,3,188.63
+SO-1080,2026-03-09,Aya Mahmoud,Alexandria,Laptop Stand,-6,2314.96
+SO-1017,2026-05-08,Aya  Mahmoud,Mansoura,Monitor 24,1200,870.61
+
+SO-1076,"Apr 2, 2026",Rana Ibrahim,Alexandria,Cable Organizer,29,1066.29
+SO-1130,2026-06-16,Youssef Kamal,Giza,Headset, 39 ,938.39
+SO-1072,2026-03-20,  Nada Farouk,Tanta   ,Wireless Mouse,3,1282.59
+SO-1100,2026-01-11,Nada Farouk, Cairo ,Mechanical Keyboard,12,1505.61
+SO-1084,2026-05-07,  Sherif Amin,Giza,Wireless Mouse,46,2301.48
+SO-1060,2026-05-20,Karim Nabil,Tanta,Laptop Sleeve,0,1949.84
+SO-1103,27 January 2026,Omar Sherif,Alexandria,USB-C Hub,68,1057.66
+SO-1096,2026-05-29,Aya Mahmoud,cairo,Mechanical Keyboard,1200,1561.47
+SO-1082,2026-04-27,Sara Adel,Alexandria,Headset,49,"$1,460.74"
+SO-1042,2026-01-21,Nour Hassan   ,Cairo,Laptop Stand,8,2263.75
+SO-1014,2026-05-29,Nada Farouk,القاهرة,Mechanical Keyboard,1200,1572.85
+SO-1114,2026-04-13,Youssef Kamal,Giza,Wireless Mouse,73,1057.75
+SO-1024,2026-01-12,Dina Samir,Cairo,Laptop Stand,39, 311.29 
+SO-1035,11/05/2026,Aya Mahmoud,Tanta,Mechanical Keyboard,66,1688.99
+SO-1017,2026-05-08,Aya  Mahmoud,Mansoura,Monitor 24,1200,870.61
+SO-1102,22 January 2026,Hala Mostafa,Cairo,Docking Station,48,656.00
+SO-1030,2026-03-20,Nour Hassan,Alexandria,Cable Organizer,5.0,1902.82
+SO-1054,07-06-2026,Mona Fathy,Giza,Docking Station,1200,871.90
+SO-1141,23 February 2026,Rana Ibrahim,Giza,Laptop Sleeve,55,2094.80
+SO-1098,2026-03-04,Hala Mostafa,Alexandria,Headset,-1200,484.23
+SO-1056,2026-02-18,Dina Samir,Tanta,Headset,11.0,"2,116.91"
+SO-1069,2026-06-28,Sherif Amin,tanta,USB-C Hub,55,1602.21
+SO-1134,2 April 2026,Hala Mostafa,Cairo,Headset,11,1180.13
+SO-1135,"Jan 10, 2026",Sherif Amin,Giza,USB-C Hub,30,1194.62
+SO-1021,2026-05-30,Youssef Kamal,Aswan,Cable Organizer,"1,200", 1008.28 
+SO-1143,"Feb 15, 2026",Aya Mahmoud,Aswan,Mechanical Keyboard,1200,1177.45
+SO-1111,2026-01-24,Mahmoud Ezzat,Giza,USB-C Hub, 8 , 203.13 
+SO-1037,2026-06-09,Nada Farouk,Cairo,Monitor 24,9,1992.27
+,,,,,,
+SO-1090,2026-03-06,Sara Adel,Alexandria,Laptop Sleeve,1,1956.03
+SO-1005,2026-06-10,Nour Hassan,Aswan,Docking Station,-53,151.17
+SO-1089,2026-04-07,Sherif Amin   ,  Alexandria,Laptop Stand,88,563.57
+SO-1107,2026-03-10,Mahmoud Ezzat,Mansoura,Laptop Stand,71,1668.05
+SO-1023,2026-04-24,Karim Nabil,ALEXANDRIA,Cable Organizer,8,1425.65
+SO-1108,2026-06-14,Sara Adel,Aswan ,Cable Organizer,7,530.32
+SO-1117,2026-06-21,Nour Hassan,Giza,Laptop Stand,-8,670.49
+SO-1095,2026-06-30,Mona Fathy,MANSOURA,Laptop Sleeve,12,1766.27
+SO-1081,2026-06-16,Omar Sherif,El Mansoura,Headset,6,2295.93
+SO-1011,2026-01-08,Bassel  Hany,  Cairo,Docking Station,74,969.24
+SO-1133,2026-02-01,Nour Hassan,Mansoura,Wireless Mouse,6,2336.77
+SO-1061,4 March 2026,Dina Samir,Cairo,Laptop Stand,1200,1310.97
+SO-1068,"Feb 5, 2026",Sherif Amin,Giza,Webcam 1080p,7,865.36
+SO-1016,2026-06-26,Dina Samir,cairo,Docking Station,89,772.92
+SO-1012,2026-06-30,Tarek Fouad,Aswan,Laptop Sleeve,7.0,"$1,844.95"
+SO-1043,2026-04-01,Sara Adel,Tanta,Webcam 1080p,76,"$1,419.88"
+SO-1020,2026-04-09,Tarek  Fouad,  Tanta,Headset,34,1205.90
+SO-1049,2026-01-10,Mona Fathy,الاسكندرية,Headset,83,1790.78
+SO-1084,2026-05-07,  Sherif Amin,Giza,Wireless Mouse,46,2301.48
+SO-1015,2026-04-27,Rana Ibrahim,Tanta,Cable Organizer,5.0,1193.90
+SO-1129,2026-05-18,Hala Mostafa   ,Giza,Headset,4,779.21
+SO-1022,30/01/2026,Mona Fathy,Tanta,Laptop Sleeve,4,974.44
+SO-1063,2026-01-05,Omar Sherif,Aswan,Monitor 24,0,2194.40
+SO-1022,30/01/2026,Mona Fathy,Tanta,Laptop Sleeve,4,974.44
+SO-1019,2026-02-07,Nada Farouk,Aswan,Laptop Stand,4,1507.24
+
+SO-1128,2026-05-01,Mahmoud Ezzat,Giza,Webcam 1080p,0,1543.77
+SO-1101,2026-01-11,Sara Adel,Cairo,Wireless Mouse,1200,2192.64
+SO-1077,2026-03-01,Karim Nabil,Aswan,USB-C Hub,79.0,"1,692.25"
+SO-1138,2026-03-11,Hala Mostafa,Aswan,Wireless Mouse,0,1011.66
+SO-1093,2026-03-02,Dina Samir,Aswan,Laptop Stand, 8 ,2122.38
+SO-1073,2026-06-19,Bassel Hany,Alexandria,Laptop Stand,-1200,138.62
+SO-1065,2026-02-12,Omar  Sherif,  Tanta,Laptop Stand,1200,1843.33
+SO-1121,2026-05-27,Hala Mostafa   ,Alexandria,Headset,85,916.11
+,,,,,,
+SO-1040,2026-05-26,Hala Mostafa,Aswan,Wireless Mouse,1200,150.71
+SO-1058,12 May 2026,Nour Hassan,Alexandria,Docking Station,73,2381.25
+SO-1066,2026-03-17,Rana Ibrahim,Alexandria,USB-C Hub,2.0,662.69
+SO-1048,2026-01-15,Bassel Hany,Aswan,Monitor 24,8,1242.50
+SO-1033,2026-02-22,Nada Farouk,Mansoura,Cable Organizer,1200,490.45
+SO-1132,2026-05-30,  Tarek Fouad,Tanta,USB-C Hub,32,892.85
+SO-1124,26/02/2026,Mahmoud Ezzat,Aswan,Headset,6,1578.18
+SO-1002,2026-06-28,Mona Fathy,Alexandria,Wireless Mouse,79.0,$673.13
+,,,,,,
+SO-1123,2026-05-26,Nada Farouk,Alexandria ,Headset,47,538.16
+SO-1072,2026-03-20,  Nada Farouk,Tanta   ,Wireless Mouse,3,1282.59
+SO-1127,2026-06-27,Sherif Amin,Aswan,USB-C Hub,"1,200","1,032.86"
+SO-1133,2026-02-01,Nour Hassan,Mansoura,Wireless Mouse,6,2336.77
+SO-1097,2026-05-15,Omar Sherif,Aswan,Webcam 1080p,-3,1137.18
+SO-1055,2026-05-03,Nour Hassan,aswan,Wireless Mouse,29,1142.42
+SO-1139,2026-06-15,Omar  Sherif,Alexandria,Cable Organizer,1200,2286.03
+SO-1013,2026-01-30,Dina  Samir,Aswan,Webcam 1080p,28,1482.99
+SO-1119,2026-01-24,Sherif Amin,Mansoura,Wireless Mouse,8.0, 1626.6 
+SO-1068,"Feb 5, 2026",Sherif Amin,Giza,Webcam 1080p,7,865.36
+SO-1009,2026-02-25,Sara Adel,Tanta,Headset,12,894.51
+SO-1087,2026-01-30,Omar Sherif, Tanta ,Mechanical Keyboard,1200,678.12
+SO-1007,2026-06-10,Tarek Fouad,القاهرة,Laptop Stand,1200,1548.96
+SO-1057,2026-02-05,Hala Mostafa,Alexandria,Headset,32.0, 1881.46 
+SO-1074,2026-04-22,Tarek Fouad,Alexandria,Monitor 24,1200,197.19
+
+SO-1118,2026-06-29,Karim Nabil,Cairo,Docking Station,-3,125.55
+SO-1015,2026-04-27,Rana Ibrahim,Tanta,Cable Organizer,5.0,1193.90
+SO-1052,2026-01-08,Mahmoud Ezzat,Alexandria,Monitor 24,12,2080.27
+SO-1041,2026-01-09,Hala Mostafa,ASWAN,USB-C Hub,11,503.34
+SO-1062,2026-06-22,  Sherif Amin,Mansoura,Webcam 1080p,83,1203.09
+,,,,,,
+SO-1078,21-02-2026,Hala Mostafa,Aswan,Mechanical Keyboard,5,1099.02
+SO-1129,2026-05-18,Hala Mostafa   ,Giza,Headset,4,779.21
+SO-1023,2026-04-24,Karim Nabil,ALEXANDRIA,Cable Organizer,8,1425.65
+SO-1053,2026-03-10,Sherif Amin,Alexandria,Webcam 1080p,-8,904.23
+SO-1071,2026-01-18,Rana Ibrahim,MANSOURA,Laptop Sleeve,89,2340.27
+SO-1026,2026-06-04,Omar Sherif,Giza,Cable Organizer,6,1086.88
+SO-1137,2026-02-20,  Mahmoud Ezzat,Alexandria,Webcam 1080p,5,1863.21
+SO-1092,2026-03-23,Nour Hassan,CAIRO,Docking Station,1200,226.27
+SO-1004,2026-01-22,  Omar Sherif,Giza,Laptop Sleeve,7,212.02
+SO-1099,2026-02-17,Dina Samir,Mansoura,USB-C Hub,7,343.39
+SO-1075,2026-05-21,Aya Mahmoud,Tanta,Webcam 1080p,"1,200","1,914.52"
+SO-1091,2026-05-16,Sherif Amin,Alexandria,Webcam 1080p,1,2201.91
+SO-1028,20 May 2026,Mona Fathy,Alexandria,Monitor 24,1,617.87
