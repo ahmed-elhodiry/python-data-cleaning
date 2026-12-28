@@ -134,3 +134,10 @@ cleaning_report.md       the cleaning report
 - Slashed dates are read day-first (`dd/mm/yyyy`). That is stated here so the rule is not hidden in the code.
 - Rows that cannot be parsed are never dropped silently. A row with an unreadable date or number is counted in the report, and the report has its own section for it.
 - `review_flag` is left empty on rows that need no review.
+
+
+---
+
+## الترخيص / License
+
+MIT — see [LICENSE](LICENSE).
